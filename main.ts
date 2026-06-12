@@ -13,4 +13,3 @@ basic.showIcon(IconNames.Happy)
 input.onButtonPressed(Button.A, function () {
     robotbit.StpCarMove(0, 48)
 })
-
