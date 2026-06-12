@@ -5,4 +5,12 @@
  * This program ...
 */
 
-basic.showString('Hello, World!')
+//set up
+basic.clearScreen()
+basic.showIcon(IconNames.Happy)
+
+//move
+input.onButtonPressed(Button.A, function () {
+    robotbit.StpCarMove(0, 48)
+})
+
